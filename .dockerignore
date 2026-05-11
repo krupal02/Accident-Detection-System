@@ -1,0 +1,11 @@
+yolo_runs*
+venv
+__pycache__
+*.jpg
+*.png
+temp
+.git
+.DS_Store
+ai_project.ipynb
+predicted_video.mp4
+yolov8_model.pt
